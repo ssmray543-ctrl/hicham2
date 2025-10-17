@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هشام أجران | كاتب</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="main-header">
+    <div class="overlay"></div>
+    <div class="header-content">
+      <h1>هشام أجران</h1>
+      <p>كاتب عربي، صانع للكلمات والتأملات</p>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>عن الكاتب</h2>
+      <p>
+        هشام أجران كاتب ومبدع عربي يهتم بالأدب، الفلسفة، والتعبير عن الذات من خلال الكتابة. يعكس في أعماله واقع الإنسان وتفاعله مع مجتمعه وعالمه الداخلي، بأسلوب أدبي راقٍ يحمل في طياته العمق والصدق.
+      </p>
+    </div>
+  </section>
+
+  <section id="works" class="section gray-bg">
+    <div class="container">
+      <h2>آخر الأعمال</h2>
+      <div class="works-grid">
+        <div class="work-item">
+          <h3>عناقيد الغضب</h3>
+          <p>مجموعه قصصيه الكترونيه تعكس معاناه الانسان في مواجهه اصعب الظروف</p>
+        </div>
+        <div class="work-item">
+          <h3>مستنقع الخطيئه</h3>
+          <p>تدور الروايه حول ثلاثه اصدقاء نشاو معا رغم اختلاف ظروفهم</p>
+        </div>
+        <div class="work-item">
+          <h3>ملائكه وشياطين</h3>
+          <p>مجموعه قصصيه تتناول قضايا اجتماعيه وانسانيه كالهجره والبطاله</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="contact" class="section">
+  <div class="container">
+    <h2>تواصل معي</h2>
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('تم إرسال الرسالة بنجاح!');">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">رسالتك:</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+
+      <button type="submit">إرسال</button>
+    </form>
+
+    <div class="contact-info">
+      <p>أو راسلني عبر البريد: <a href="mailto:hicham@example.com">hicham.ajrani@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<div class="story-list">
+  <h2>القصص المتوفره للتحميل:</h2>
+  <ul>
+    <li><a href="عقال أسود وطربوش أحمر.pdf" download>قصة 1: عقال اسود وطربوش احمر</a></li>
+    <li><a href="هشام.pdf" download>قصة 2: ملائكه وشياطين</a></li>
+    <li><a href="pdfs/story3.pdf" download>قصة 3:غير متوفر حاليا </a></li>
+    <!-- أضف المزيد من القصص هنا -->
+  </ul>
+</div>
+
+  <footer>
+    <p>© 2025 هشام أجران. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

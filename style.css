@@ -1,0 +1,197 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Poppins:wght@700&display=swap');
+
+/* إعداد الخط */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Cairo', sans-serif;
+  background-color: #f7f7f7;
+  color: #333;
+  direction: rtl;
+}
+
+/* هيدر جميل مع صورة خلفية وتأثير تراكب */
+.main-header {
+  position: relative;
+  background-image: url('https://images.unsplash.com/photo-1526401281623-3590cfbabf8f?auto=format&fit=crop&w=1500&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.main-header .overlay {
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.header-content {
+  position: relative;
+  z-index: 2;
+  animation: fadeInDown 1.5s ease-out;
+}
+
+.header-content h1 {
+  font-size: 3em;
+  margin: 0;
+}
+
+.header-content p {
+  font-size: 1.4em;
+  margin-top: 10px;
+}
+
+/* تأثير دخول الهيدر */
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* أقسام عامة */
+.section {
+  padding: 60px 20px;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  color: #222;
+  font-size: 2em;
+  margin-bottom: 20px;
+  border-right: 5px solid #0077aa;
+  padding-right: 10px;
+}
+
+/* خلفية خفيفة */
+.gray-bg {
+  background-color: #f0f0f0;
+}
+
+/* شبكة الأعمال */
+.works-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.work-item {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.work-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+.work-item h3 {
+  margin-top: 0;
+  color: #0077aa;
+}
+
+/* تذييل الموقع */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+  font-size: 0.9em;
+}
+
+/* استجابة للجوال */
+@media (max-width: 600px) {
+  .header-content h1 {
+    font-size: 2em;
+  }
+
+  .header-content p {
+    font-size: 1em;
+  }
+}
+/* قسم التواصل */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1em;
+  background-color: #fff;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #0077aa;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background-color 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: #005f88;
+}
+
+.contact-info {
+  margin-top: 25px;
+  font-size: 0.95em;
+  color: #555;
+}
+
+.contact-info a {
+  color: #0077aa;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.story-list a {
+  text-decoration: none;
+  color: #ffffff;             /* لون النص أبيض */
+  background-color: #007BFF;  /* خلفية زرقاء */
+  padding: 10px 20px;         /* مسافة داخلية */
+  border-radius: 8px;         /* حواف دائرية */
+  display: inline-block;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.story-list a:hover {
+  background-color: #0056b3;  /* لون أغمق عند التمرير */
+  text-decoration: none;
+}
